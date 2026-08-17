@@ -1,0 +1,1114 @@
+/* =====================================================
+   GENERAL PAGE
+===================================================== */
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f7;
+    margin: 0;
+    padding: 0;
+    color: #172554;
+}
+
+
+
+
+/* =====================================================
+   MAIN CONTAINER
+===================================================== */
+
+
+.container {
+    width: 80%;
+    max-width: 900px;
+    margin: 40px auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(23, 37, 84, 0.15);
+    box-sizing: border-box;
+}
+
+
+
+
+/* =====================================================
+   HEADINGS
+===================================================== */
+
+
+h1 {
+    color: #172554;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+
+h2 {
+    color: #172554;
+}
+
+
+h3 {
+    color: #334e68;
+}
+
+
+
+
+/* =====================================================
+   FORMS
+===================================================== */
+
+
+form {
+    margin-top: 20px;
+}
+
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #172554;
+}
+
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #b8bfd0;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 15px;
+    background-color: #ffffff;
+    color: #172554;
+}
+
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #172554;
+}
+
+
+textarea {
+    min-height: 100px;
+}
+
+
+
+
+/* =====================================================
+   GENERAL BUTTONS
+===================================================== */
+
+
+button {
+    background-color: #172554;
+    color: #ffffff;
+
+
+    border: 2px solid #172554;
+
+
+    padding: 11px 20px;
+    margin-top: 15px;
+
+
+    border-radius: 8px;
+
+
+    cursor: pointer;
+
+
+    font-size: 15px;
+    font-weight: bold;
+
+
+    transition: 0.2s;
+}
+
+
+button:hover {
+    background-color: #172554;
+    color: #ffffff;
+
+
+    border-color: #172554;
+
+
+    transform: translateY(-2px);
+}
+
+
+
+
+/* =====================================================
+   GENERAL LINKS
+===================================================== */
+
+
+a {
+    color: #172554;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+
+a:hover {
+    color: #172554;
+    text-decoration: underline;
+}
+
+
+
+
+/* =====================================================
+   ITEM CARDS
+===================================================== */
+
+
+.item {
+    background-color: #ffffff;
+
+
+    border: 1px solid #d4d8e2;
+
+
+    padding: 22px;
+    margin: 20px 0;
+
+
+    border-radius: 10px;
+
+
+    box-shadow: 0 4px 12px rgba(23, 37, 84, 0.08);
+}
+
+
+.item:hover {
+    border-color: #172554;
+}
+
+
+
+
+/* =====================================================
+   STATUS
+===================================================== */
+
+
+.status {
+    font-weight: bold;
+    color: #172554;
+}
+
+
+
+
+/* =====================================================
+   NAVIGATION
+===================================================== */
+
+
+.nav {
+    background-color: #172554;
+
+
+    padding: 17px;
+
+
+    text-align: center;
+
+
+    border-radius: 8px;
+
+
+    margin-bottom: 25px;
+}
+
+
+.nav a {
+    color: #ffffff;
+
+
+    margin: 0 14px;
+
+
+    font-weight: bold;
+}
+
+
+.nav a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+
+
+
+/* =====================================================
+   SUCCESS MESSAGE
+===================================================== */
+
+
+.success {
+    background-color: #e8f5e9;
+
+
+    color: #176b3a;
+
+
+    border: 1px solid #a5d6a7;
+
+
+    padding: 12px;
+
+
+    border-radius: 6px;
+
+
+    margin: 15px 0;
+}
+
+
+
+
+/* =====================================================
+   ERROR MESSAGE
+===================================================== */
+
+
+.error {
+    background-color: #fde8e8;
+
+
+    color: #a61b1b;
+
+
+    border: 1px solid #f0b5b5;
+
+
+    padding: 12px;
+
+
+    border-radius: 6px;
+
+
+    margin: 15px 0;
+}
+
+
+
+
+/* =====================================================
+   PAGE HEADER
+===================================================== */
+
+
+.header {
+    background-color: #172554;
+
+
+    color: #ffffff;
+
+
+    padding: 22px;
+
+
+    text-align: center;
+}
+
+
+.header h1 {
+    color: #ffffff;
+
+
+    margin: 0;
+}
+
+
+
+
+/* =====================================================
+   DASHBOARD CARD
+===================================================== */
+
+
+.dashboard-card {
+    background-color: #ffffff;
+
+
+    border: 1px solid #d4d8e2;
+
+
+    padding: 30px;
+
+
+    margin: 30px auto;
+
+
+    border-radius: 12px;
+
+
+    text-align: center;
+
+
+    box-shadow: 0 5px 18px rgba(23, 37, 84, 0.10);
+
+
+    width: 80%;
+
+
+    max-width: 700px;
+
+
+    box-sizing: border-box;
+}
+
+
+
+
+/* =====================================================
+   DASHBOARD CARD HEADING
+===================================================== */
+
+
+.dashboard-card h3 {
+    color: #172554;
+
+
+    font-size: 24px;
+
+
+    margin-bottom: 25px;
+}
+
+
+
+
+/* =====================================================
+   DASHBOARD BUTTON LINKS
+===================================================== */
+
+
+.dashboard-card a {
+    display: block;
+
+
+    width: 320px;
+
+
+    margin: 15px auto;
+
+
+    padding: 14px 20px;
+
+
+    background-color: #172554;
+
+
+    color: #ffffff;
+
+
+    border: 2px solid #172554;
+
+
+    border-radius: 8px;
+
+
+    font-size: 17px;
+
+
+    font-weight: bold;
+
+
+    text-align: center;
+
+
+    text-decoration: none;
+
+
+    box-sizing: border-box;
+
+
+    transition: 0.2s;
+}
+
+
+
+
+/* Keep dashboard buttons NAVY on hover */
+
+
+.dashboard-card a:hover {
+    background-color: #172554;
+
+
+    color: #ffffff;
+
+
+    border-color: #172554;
+
+
+    text-decoration: none;
+
+
+    transform: translateY(-2px);
+}
+
+
+
+
+/* =====================================================
+   LOGOUT BUTTON
+===================================================== */
+
+
+.dashboard-card .logout-btn {
+    background-color: #172554;
+
+
+    color: #ffffff;
+
+
+    border-color: #172554;
+}
+
+
+.dashboard-card .logout-btn:hover {
+    background-color: #172554;
+
+
+    color: #ffffff;
+
+
+    border-color: #172554;
+}
+
+
+
+
+/* =====================================================
+   SMALL TEXT
+===================================================== */
+
+
+.small-text {
+    color: #64748b;
+
+
+    font-size: 14px;
+}
+
+
+
+
+/* =====================================================
+   PAGE TITLE
+===================================================== */
+
+
+.page-title {
+    color: #172554;
+
+
+    border-bottom: 3px solid #172554;
+
+
+    padding-bottom: 12px;
+
+
+    margin-bottom: 25px;
+}
+
+
+
+
+/* =====================================================
+   GENERAL ACTION BUTTONS
+===================================================== */
+
+
+.action-btn {
+    display: inline-block;
+
+
+    background-color: #172554;
+
+
+    color: #ffffff;
+
+
+    padding: 11px 20px;
+
+
+    margin: 10px 8px 10px 0;
+
+
+    border: 2px solid #172554;
+
+
+    border-radius: 8px;
+
+
+    font-size: 16px;
+
+
+    font-weight: bold;
+
+
+    text-decoration: none;
+
+
+    box-sizing: border-box;
+
+
+    transition: 0.2s;
+}
+
+
+.action-btn:hover {
+    background-color: #172554;
+
+
+    color: #ffffff;
+
+
+    border-color: #172554;
+
+
+    text-decoration: none;
+
+
+    transform: translateY(-2px);
+}
+
+
+
+
+/* =====================================================
+   RETURN BUTTON
+===================================================== */
+
+
+.return-btn {
+    display: inline-block;
+
+
+    background-color: #172554;
+
+
+    color: #ffffff;
+
+
+    padding: 11px 20px;
+
+
+    margin: 10px 8px 10px 0;
+
+
+    border: 2px solid #172554;
+
+
+    border-radius: 8px;
+
+
+    font-size: 16px;
+
+
+    font-weight: bold;
+
+
+    text-decoration: none;
+
+
+    transition: 0.2s;
+}
+
+
+.return-btn:hover {
+    background-color: #172554;
+
+
+    color: #ffffff;
+
+
+    border-color: #172554;
+
+
+    text-decoration: none;
+
+
+    transform: translateY(-2px);
+}
+
+
+
+
+/* =====================================================
+   DASHBOARD BUTTON
+===================================================== */
+
+
+.dashboard-btn {
+    display: inline-block;
+
+
+    background-color: #172554;
+
+
+    color: #ffffff;
+
+
+    padding: 11px 20px;
+
+
+    margin: 10px 8px 10px 0;
+
+
+    border: 2px solid #172554;
+
+
+    border-radius: 8px;
+
+
+    font-size: 16px;
+
+
+    font-weight: bold;
+
+
+    text-decoration: none;
+
+
+    transition: 0.2s;
+}
+
+
+.dashboard-btn:hover {
+    background-color: #172554;
+
+
+    color: #ffffff;
+
+
+    border-color: #172554;
+
+
+    text-decoration: none;
+
+
+    transform: translateY(-2px);
+}
+
+
+
+
+/* =====================================================
+   HOMEPAGE
+===================================================== */
+
+
+.home-container {
+    min-height: 100vh;
+
+
+    display: flex;
+
+
+    justify-content: center;
+
+
+    align-items: center;
+
+
+    background-color: #eef2f7;
+
+
+    padding: 30px;
+
+
+    box-sizing: border-box;
+}
+
+
+
+
+/* =====================================================
+   HOMEPAGE WHITE BOX
+===================================================== */
+
+
+.home-content {
+    background-color: #ffffff;
+
+
+    width: 850px;
+
+
+    max-width: 90%;
+
+
+    padding: 50px;
+
+
+    text-align: center;
+
+
+    border-radius: 18px;
+
+
+    box-shadow: 0 8px 25px rgba(23, 37, 84, 0.15);
+
+
+    box-sizing: border-box;
+}
+
+
+
+
+/* =====================================================
+   WELCOME MESSAGE
+===================================================== */
+
+
+.welcome-message {
+    color: #172554;
+
+
+    font-size: 21px;
+
+
+    font-weight: bold;
+
+
+    line-height: 1.5;
+
+
+    margin-bottom: 25px;
+}
+
+
+
+
+/* =====================================================
+   HOMEPAGE MAIN TITLE
+===================================================== */
+
+
+.home-content h1 {
+    color: #172554;
+
+
+    font-size: 42px;
+
+
+    line-height: 1.25;
+
+
+    margin: 0 0 20px 0;
+}
+
+
+
+
+/* =====================================================
+   HOMEPAGE TAGLINE
+===================================================== */
+
+
+.tagline {
+    color: #475569;
+
+
+    font-size: 20px;
+
+
+    margin-bottom: 35px;
+}
+
+
+
+
+/* =====================================================
+   HOMEPAGE BUTTON AREA
+===================================================== */
+
+
+.home-buttons {
+    display: flex;
+
+
+    flex-direction: column;
+
+
+    align-items: center;
+
+
+    gap: 15px;
+}
+
+
+
+
+/* =====================================================
+   HOMEPAGE COMMON BUTTON
+===================================================== */
+
+
+.btn {
+    display: block;
+
+
+    width: 320px;
+
+
+    padding: 14px 20px;
+
+
+    border-radius: 8px;
+
+
+    font-size: 17px;
+
+
+    font-weight: bold;
+
+
+    text-align: center;
+
+
+    text-decoration: none;
+
+
+    box-sizing: border-box;
+
+
+    transition: 0.2s;
+}
+
+
+
+
+/* =====================================================
+   REGISTER BUTTON
+===================================================== */
+
+
+.register-btn {
+    background-color: #172554;
+
+
+    color: #ffffff;
+
+
+    border: 2px solid #172554;
+}
+
+
+.register-btn:hover {
+    background-color: #172554;
+
+
+    color: #ffffff;
+
+
+    border-color: #172554;
+
+
+    transform: translateY(-2px);
+
+
+    text-decoration: none;
+}
+
+
+
+
+/* =====================================================
+   LOGIN BUTTON
+===================================================== */
+
+
+.login-btn {
+    background-color: #172554;
+
+
+    color: #ffffff;
+
+
+    border: 2px solid #172554;
+}
+
+
+.login-btn:hover {
+    background-color: #172554;
+
+
+    color: #ffffff;
+
+
+    border-color: #172554;
+
+
+    transform: translateY(-2px);
+
+
+    text-decoration: none;
+}
+
+
+
+
+/* =====================================================
+   BROWSE BUTTON
+===================================================== */
+
+
+.browse-btn {
+    background-color: #ffffff;
+
+
+    color: #172554;
+
+
+    border: 2px solid #172554;
+}
+
+
+.browse-btn:hover {
+    background-color: #172554;
+
+
+    color: #ffffff;
+
+
+    border-color: #172554;
+
+
+    transform: translateY(-2px);
+
+
+    text-decoration: none;
+}
+
+
+
+
+/* =====================================================
+   RESPONSIVE DESIGN
+===================================================== */
+
+
+@media (max-width: 700px) {
+
+
+    .home-content {
+        padding: 30px 20px;
+    }
+
+
+    .home-content h1 {
+        font-size: 32px;
+    }
+
+
+    .welcome-message {
+        font-size: 18px;
+    }
+
+
+    .tagline {
+        font-size: 17px;
+    }
+
+
+    .btn {
+        width: 100%;
+        max-width: 320px;
+    }
+
+
+    .dashboard-card {
+        width: 95%;
+        padding: 20px;
+    }
+
+
+    .dashboard-card a {
+        width: 100%;
+        max-width: 320px;
+    }
+
+
+}
+/* =====================================================
+   BUTTON LINKS & TEXT PASSWORD TOGGLE
+===================================================== */
+
+/* Makes link tags look identical to your navy buttons */
+.btn-action {
+    display: inline-block;
+    background-color: #172554;
+    color: #ffffff;
+    border: 2px solid #172554;
+    padding: 11px 20px;
+    margin-top: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    box-sizing: border-box;
+    transition: 0.2s;
+    text-align: center;
+}
+
+.btn-action:hover {
+    background-color: #172554;
+    color: #ffffff;
+    border-color: #172554;
+    transform: translateY(-2px);
+    text-decoration: none;
+}
+
+/* Places buttons side by side */
+.button-group {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* Aligns the plain text "Show" next to the Password label */
+.password-label-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.password-label-row label {
+    margin: 0;
+}
+
+.text-toggle {
+    color: #172554;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    user-select: none;
+}
+
+.text-toggle:hover {
+    text-decoration: underline;
+}
